@@ -1,4 +1,4 @@
-# BIAS Smart Attendance System
+# BIAS(a college) Smart Attendance System
 
 Single-file Flask + OpenCV face-recognition attendance app, with automatic
 Excel logging (embedded student photo, In-Time, Out-Time, late status).
