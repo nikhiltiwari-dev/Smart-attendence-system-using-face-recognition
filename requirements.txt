@@ -1,0 +1,19 @@
+# BIAS Smart Attendance System — Python dependencies
+#
+# IMPORTANT ABOUT OPENCV:
+# The newest opencv-contrib-python release (5.0.0.x) ships with its
+# bundled Haar-cascade data files MISSING on some platforms/builds.
+# That is what caused the errors you saw:
+#   AttributeError: module 'cv2' has no attribute 'CascadeClassifier'
+#   cv2.error: ... !empty() in function 'cv::CascadeClassifier::detectMultiScale'
+#
+# Pinning to 4.10.0.84 below installs a known-good build that DOES
+# include the cascade files, which avoids the problem at the source.
+# (app.py also has a built-in fallback that auto-downloads the cascade
+# file if it's ever missing, so you're covered either way.)
+
+flask>=2.3
+opencv-contrib-python==4.10.0.84
+numpy>=1.24,<2.3
+openpyxl>=3.1
+Pillow>=10.0
